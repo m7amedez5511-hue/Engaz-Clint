@@ -1,0 +1,11 @@
+.userList{
+   display: flex;
+   flex-direction: column;
+    /* border-radius: 1.25rem; */
+    position: absolute;
+    left: 0;
+    overflow: hidden;
+    
+
+top: 125%;
+}

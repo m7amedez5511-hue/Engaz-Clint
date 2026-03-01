@@ -1,0 +1,26 @@
+.mainChat{
+    /* color: black !important; */
+    /* background-color: aquamarine; */
+    margin-right: 1.875rem;
+}
+
+
+@media screen and (max-width: 373px) {
+    .mainChat{
+    width:calc(100% - 20px) ;
+    margin-right: .625rem ;
+
+       /* background-color: blue; */
+    }
+  }
+@media screen and (max-width: 250px) {
+    .mainChat{
+    width:calc(100% - 30px) ;
+    margin-right: 0px ;
+    margin-left: 30px ;
+
+    justify-content: center !important;
+
+       /* background-color: rgb(255, 0, 0); */
+    }
+  }

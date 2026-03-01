@@ -1,0 +1,52 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  @apply text-sm;
+  scrollbar-gutter: initial !important;
+}
+
+/* Start Swiper */
+.swiper {
+  @apply !static;
+}
+
+.swiper .swiper-button-prev,
+.swiper .swiper-button-next {
+  @apply absolute top-0 size-14 bg-white text-primary rounded-full shadow-md hover:bg-primary hover:text-white transition hidden lg:flex;
+}
+
+.swiper .swiper-button-prev {
+  right: 88% !important;
+}
+
+.swiper .swiper-button-prev::after,
+.swiper .swiper-button-next::after {
+  content: "\279C" !important;
+}
+
+.swiper .swiper-button-next::after {
+  @apply rotate-180;
+}
+
+.swiper .swiper-pagination.swiper-pagination-bullets {
+  @apply -bottom-14;
+}
+
+.swiper .swiper-pagination.swiper-pagination-bullets .swiper-pagination-bullet {
+  @apply bg-gray-950 rounded-full w-6 h-2;
+  
+}
+
+.swiper
+  .swiper-pagination.swiper-pagination-bullets
+  .swiper-pagination-bullet.swiper-pagination-bullet-active {
+  @apply bg-primary w-12;
+}
+/* End Swiper */
+
+.fit_content{
+  width: fit-content;
+  
+}
